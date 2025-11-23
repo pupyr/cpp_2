@@ -61,5 +61,11 @@ int main(){
 
 	cout<<"cuda     : "<<result<<" : "<<t.elapsed()<<endl;
 
+	free(A);
+	free(B);
+	free(C);
+	cudaFree(d_A);
+	cudaFree(d_B);
+	cudaFree(d_C);
 
 }
